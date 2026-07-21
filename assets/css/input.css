@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import './general/_config.scss';
+@import './general/_globals.scss';
+
+/* Components */
+@import './components/_buttons.scss';

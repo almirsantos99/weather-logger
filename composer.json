@@ -1,0 +1,51 @@
+{
+  "name": "almirsantos99/weather-logger",
+  "description": "A WordPress plugin for logging weather data with OOP architecture, REST API endpoints, and Gutenberg blocks.",
+  "type": "wordpress-plugin",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Almir Santos",
+      "email": "almir.santos@stellarwp.com",
+      "homepage": "https://almirsantos99.com"
+    }
+  ],
+  "require": {},
+  "require-dev": {
+    "codeception/module-asserts": "^1.0",
+    "codeception/module-cli": "^1.0",
+    "codeception/module-db": "^1.0",
+    "codeception/module-filesystem": "^1.0",
+    "codeception/module-phpbrowser": "^1.0",
+    "codeception/module-rest": "^1.0",
+    "codeception/module-webdriver": "^1.0",
+    "codeception/util-universalframework": "^1.0",
+    "phpunit/phpunit": "^9.6",
+    "lucatume/wp-browser": "^3.0",
+    "szepeviktor/phpstan-wordpress": "^1.1",
+    "behat/gherkin": "4.12"
+  },
+  "minimum-stability": "stable",
+  "autoload": {
+    "psr-4": {
+      "Weather\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Weather\\Tests\\": "tests/_support/Helper/",
+      "Weather\\Tests\\Traits\\": "tests/_support/Traits/"
+    }
+  },
+  "scripts": {
+    "test:analysis": [
+      "phpstan analyse -c phpstan.neon.dist --memory-limit=512M"
+    ]
+  },
+  "scripts-descriptions": {
+    "test:analysis": "Run static code analysis."
+  },
+  "platform": {
+    "php": "8.0"
+  }
+}

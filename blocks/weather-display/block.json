@@ -1,0 +1,27 @@
+{
+  "apiVersion": 2,
+  "name": "weather/weather-display",
+  "title": "Weather Display",
+  "category": "widgets",
+  "icon": "cloud",
+  "description": "Display filtered weather entries.",
+  "textdomain": "weather",
+  "editorScript": "file:./index.js",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php",
+
+  "attributes": {
+    "date": {
+      "type": "string",
+      "default": ""
+    },
+    "location": {
+      "type": "string",
+      "default": ""
+    },
+    "weather": {
+      "type": "string",
+      "default": ""
+    }
+  }
+}

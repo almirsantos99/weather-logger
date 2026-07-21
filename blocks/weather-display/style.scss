@@ -1,0 +1,51 @@
+.weather-list {
+    h2 {
+        @apply text-2xl font-bold mb-4;
+    }
+
+    .weather-no-results {
+        @apply text-gray-500;
+    }
+
+    &__content {
+        @apply relative;
+
+        .weather-table {
+            @apply w-full border-collapse rounded-lg px-2 py-4;
+
+            th, td {
+                @apply border border-t-0 border-x-0 py-2 text-left text-base;
+            }
+
+            td:first-child {
+                @apply font-bold;
+            }
+
+            th:nth-child(2),
+            td:nth-child(2) {
+                @apply px-2;
+            }
+        }
+    }
+
+    &__pagination {
+        @apply flex justify-between gap-2 mt-4;
+
+        button {
+            @apply h-[44px] min-w-[100px] text-white px-4 py-2 rounded-lg transition-colors duration-300 text-sm uppercase font-normal tracking-wide;
+
+            &:disabled:not(.weather-admin) {
+                @apply bg-gray-400 cursor-not-allowed;
+            }
+
+            &:not(:disabled),
+            &.weather-admin {
+                @apply bg-[#35A97F] hover:bg-[#194E3B];
+            }
+        }
+    }
+
+	&__message {
+		@apply font-bold text-sm;
+	}
+}

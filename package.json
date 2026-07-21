@@ -1,0 +1,19 @@
+{
+  "name": "weather-logger",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "wp-scripts build --webpack-src-dir=blocks",
+    "start-blocks": "wp-scripts start --webpack-src-dir=blocks",
+    "build-tailwind": "npx @tailwindcss/cli -i ./assets/css/input.css -o ./assets/css/style.css --minify",
+    "start-tailwind": "npx @tailwindcss/cli -i ./assets/css/input.css -o ./assets/css/style.css --watch"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^26.0.0",
+    "autoprefixer": "^10.4.24",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.19"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.18"
+  }
+}

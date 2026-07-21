@@ -1,0 +1,27 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 2,
+  "name": "weather/form-insert-weather",
+  "title": "Weather Form",
+  "category": "widgets",
+  "icon": "cloud",
+  "description": "Form to submit the weather data.",
+  "textdomain": "weather",
+  "editorScript": "file:./index.js",
+  "script": "weather-js",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php",
+  "attributes": {
+    "filterDate": {
+      "type": "string",
+      "default": ""
+    },
+    "filterLocation": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "supports": {
+    "multiple": false
+  }
+}
